@@ -15,10 +15,10 @@
 </div>
 
 <p align="center">
-  <a href="#the-first-chapter-from-manuscript-to-book"><img width="24%" src="docs/assets/writer-small.webp" alt="Visit the three studios"></a>
-  <a href="#four-realms-one-creative-home"><img width="24%" src="docs/assets/realms/realm-grove-view.webp" alt="Discover the four Realms"></a>
-  <a href="#beyond-the-page"><img width="24%" src="docs/assets/beyond-small.webp" alt="Explore future ambitions"></a>
-  <a href="#what-we-believe"><img width="24%" src="docs/assets/philosophy-small.webp" alt="Read the creator-first philosophy"></a>
+  <a href="#the-first-chapter-from-manuscript-to-book"><img width="22%" src="docs/assets/writer-small.webp" alt="Visit the three studios"></a>
+  <a href="#four-realms-one-creative-home"><img width="22%" src="docs/assets/realms/realm-grove-view.webp" alt="Discover the four Realms"></a>
+  <a href="#beyond-the-page"><img width="22%" src="docs/assets/beyond-small.webp" alt="Explore future ambitions"></a>
+  <a href="#what-we-believe"><img width="22%" src="docs/assets/philosophy-small.webp" alt="Read the creator-first philosophy"></a>
 </p>
 
 <p align="center">
@@ -50,7 +50,7 @@ Powerful tools. Extraordinary environments. Creative freedom.
 
 Our first generation of professional tools is focused on the author and the journey from the written word to a publication-ready work.
 
-**Development status** · All three studios are in pre-release development and qualification. This public showcase offers no downloads or sales.
+**Development status** · All three studios are in pre-release development and qualification. This public showcase offers no software downloads or sales.
 
 <table>
   <tr>
@@ -73,9 +73,9 @@ Our first generation of professional tools is focused on the author and the jour
 <summary><strong>See the Studio design previews from The Author’s Crisis</strong></summary>
 
 <p align="center">
-  <a href="docs/assets/previews/writer-design-preview.webp"><img width="32%" src="docs/assets/previews/writer-design-preview.webp" alt="Writer Studio design preview: a manuscript on a dark writing workspace"></a>
-  <a href="docs/assets/previews/publishing-design-preview.webp"><img width="32%" src="docs/assets/previews/publishing-design-preview.webp" alt="Publishing Studio design preview: a formatted book page"></a>
-  <a href="docs/assets/previews/cover-design-preview.webp"><img width="32%" src="docs/assets/previews/cover-design-preview.webp" alt="Cover Studio design preview: a blue book cover with gold ornamentation"></a>
+  <a href="docs/assets/previews/writer-design-preview.webp"><img width="31%" src="docs/assets/previews/writer-design-preview.webp" alt="Writer Studio design preview: a manuscript on a dark writing workspace"></a>
+  <a href="docs/assets/previews/publishing-design-preview.webp"><img width="31%" src="docs/assets/previews/publishing-design-preview.webp" alt="Publishing Studio design preview: a formatted book page"></a>
+  <a href="docs/assets/previews/cover-design-preview.webp"><img width="31%" src="docs/assets/previews/cover-design-preview.webp" alt="Cover Studio design preview: a blue book cover with gold ornamentation"></a>
 </p>
 
 **Three dedicated studios. One creative journey.**
@@ -217,7 +217,7 @@ These are directions for our future work, not features currently available for p
   <img width="100%" src="docs/assets/motion/legendarium-2d-to-3d.gif" alt="Cartography concept: a golden light traces a river on an illustrated map before the scene transitions into a three-dimensional mountain valley and watchtower.">
 </picture>
 
-[View the still comparison instead](docs/assets/motion/legendarium-2d-to-3d-still.webp) · [Watch the high-quality silent video](docs/assets/motion/legendarium-2d-to-3d.mp4)
+[View the still comparison instead](docs/assets/motion/legendarium-2d-to-3d-still.webp) · [Download the silent MP4 · 3.4 MB](docs/assets/motion/legendarium-2d-to-3d.mp4?raw=true)
 
 </div>
 
@@ -279,7 +279,7 @@ We welcome interest from creators, independent studios, educators and prospectiv
 <details>
 <summary><strong>Explore the interactive exhibition locally</strong></summary>
 
-Download the repository ZIP from the Code menu, extract it, and open <code>docs/index.html</code> in a browser. Use the illustrated scenes, arrow keys or a swipe to travel. Choose <em>Pause motion</em> for a still experience. The exhibition also respects your device’s reduced-motion preference.
+Download the repository ZIP from the Code menu, extract it, and open <code>docs/index.html</code> in a browser. Use the illustrated scenes, arrow keys or a swipe to travel. In <em>Beyond the Page</em>, select <em>Watch the concept</em> to play the silent Cartography film. Choose <em>Pause motion</em> for a still experience. The exhibition also respects your device’s reduced-motion preference.
 
 </details>
 

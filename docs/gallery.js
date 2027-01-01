@@ -151,6 +151,7 @@
     if (focusOnReturn?.isConnected)
       focusOnReturn.focus({ preventScroll: true });
   }
+  dialog.addEventListener("close", () => $("video", reading)?.pause());
   $(".dismiss").onclick = dismiss;
   dialog.oncancel = (e) => {
     e.preventDefault();
