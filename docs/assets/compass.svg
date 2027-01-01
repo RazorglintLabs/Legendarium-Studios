@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="44" viewBox="0 0 1000 44" role="img" aria-label="Decorative compass star">
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      .ray { animation: light 4.8s ease-in-out infinite }
+      @keyframes light { 0%,100% {opacity:.28} 50% {opacity:1} }
+    }
+  </style>
+  <defs>
+    <linearGradient id="gold">
+      <stop stop-color="#b58c53" stop-opacity="0"/>
+      <stop offset=".48" stop-color="#c09858"/>
+      <stop offset=".52" stop-color="#c09858"/>
+      <stop offset="1" stop-color="#b58c53" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path stroke="url(#gold)" fill="none" d="M25 22H462l6-3 6 3-6 3-6-3h22m32 0h22l-6-3-6 3 6 3 6-3h437"/>
+  <path fill="#ba914d" d="M500 3l2.4 16.6L519 22l-16.6 2.4L500 41l-2.4-16.6L481 22l16.6-2.4z"/>
+  <path class="ray" fill="#edc078" d="M490 12l10 7 10-7-7 10 7 10-10-7-10 7 7-10z"/>
+</svg>
