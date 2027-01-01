@@ -124,16 +124,14 @@
     if (open) $("summary").focus();
   }
   toggle.onclick = () => navigation(!menu.classList.contains("open"));
-  document.addEventListener("pointerdown", (e) => {
+  function closeOutside(e) {
     if (!e.target.closest("header")) navigation(false);
-    else if (!e.target.closest(".studios,.mobile-control"))
+    // Keep the mobile menu stable until the selected link receives its click.
+    else if (!menu.classList.contains("open") && !e.target.closest(".studios,.mobile-control"))
       studies.open = false;
-  });
-  document.addEventListener("focusin", (e) => {
-    if (!e.target.closest("header")) navigation(false);
-    else if (!e.target.closest(".studios,.mobile-control"))
-      studies.open = false;
-  });
+  }
+  document.addEventListener("pointerdown", closeOutside);
+  document.addEventListener("focusin", closeOutside);
   matchMedia("(max-width:880px)").addEventListener("change", () =>
     navigation(false),
   );
