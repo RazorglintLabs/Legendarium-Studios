@@ -217,7 +217,7 @@ These are directions for our future work, not features currently available for p
   <img width="100%" src="docs/assets/motion/legendarium-2d-to-3d.gif" alt="Cartography concept: a golden light traces a river on an illustrated map before the scene transitions into a three-dimensional mountain valley and watchtower.">
 </picture>
 
-[View the still comparison instead](docs/assets/motion/legendarium-2d-to-3d-still.webp) · [Download the silent MP4 · 3.4 MB](docs/assets/motion/legendarium-2d-to-3d.mp4?raw=true)
+[View the still comparison instead](docs/assets/motion/legendarium-2d-to-3d-still.webp) · [Download the silent MP4 · 3.4 MB](https://raw.githubusercontent.com/RazorglintLabs/Legendarium-Studios/08fca9c6f3d425e22e6bada9ba6a27a4e5adb1a6/docs/assets/motion/legendarium-2d-to-3d.mp4)
 
 </div>
 
